@@ -8,7 +8,7 @@ A short spoken overview of this project, followed by the questions people usuall
 
 ## The 90-second overview
 
-> In my data-intelligence internship I run a weekly pipeline that reconciles about 3,400 wellbeing alerts with 1,700 CRM cases before they reach a dashboard. The hard part is not the dashboard; it is making sure the numbers underneath can be trusted. That work is confidential, so I rebuilt the method from scratch, in public, on a recruiting funnel.
+> In a data-intelligence internship I ran a weekly pipeline that reconciled records from different systems before they reached a dashboard. The hard part is not the dashboard; it is making sure the numbers underneath can be trusted. That work is confidential, so I rebuilt the method from scratch, in public, on a recruiting funnel.
 >
 > Three systems describe the same candidates and disagree in nine ways: duplicates, spelling variants, broken keys, impossible dates. The pipeline identifies each file by its content, validates it in two layers (pandera for schemas, hand-written rules for business logic), fixes what can be fixed deterministically, and keeps out of the KPIs what cannot be trusted. Then it builds a DuckDB model and computes the KPIs in SQL.
 >
@@ -26,7 +26,7 @@ A short spoken overview of this project, followed by the questions people usuall
 A pipeline that takes recruiting data from three systems that disagree, proves it is trustworthy, and only then computes hiring-funnel KPIs. The proof is that every data-quality check finds exactly the defects that were planted on purpose, and nothing on clean data.
 
 **2. Why did you build it?**
-My internship work does the same thing with confidential data, so I can't show it. I wanted public, inspectable evidence of the method. I chose recruiting because everyone understands a hiring funnel.
+My internship work applied the same method to confidential data, so I can't show it. I wanted public, inspectable evidence of the method. I chose recruiting because everyone understands a hiring funnel.
 
 **3. Is the data real?**
 No, it is synthetic, generated with a fixed seed. That is a feature: because I know exactly which defects and effects I planted, I can check that the pipeline finds them. Every findings slide and section says the data is synthetic.
