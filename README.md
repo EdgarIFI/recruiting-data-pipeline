@@ -11,7 +11,7 @@ Python · SQL (DuckDB) · pandera · pytest · GitHub Actions. **All data is syn
 - Results come with their uncertainty (95% Wilson intervals), and an **Objection** step tries to break the conclusions before anyone reads them.
 - **[Case-study deck (PDF, 13 slides)](docs/deck/recruiting-pipeline-case-study.pdf)** · [90-second walkthrough and FAQ](docs/walkthrough.md) ([español](docs/walkthrough.es.md)) · [summary](docs/summary.md) · [validation report](docs/validation_report.md)
 
-**Why this project exists.** In my data-intelligence internship I run a weekly pipeline that reconciles about 3,400 wellbeing alerts with 1,700 CRM cases before they feed a dashboard. That work and its data are confidential, so this repository rebuilds the *method* from scratch in a domain anyone can inspect: a recruiting funnel.
+**Why this project exists.** In a data-intelligence internship I ran a weekly pipeline that reconciled records from different systems before they fed a dashboard. That work and its data are confidential, so nothing here comes from it: this repository rebuilds the *method* from scratch in a domain anyone can inspect: a recruiting funnel.
 
 ![Hiring funnel](docs/figures/funnel.png)
 

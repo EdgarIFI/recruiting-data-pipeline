@@ -8,7 +8,7 @@ Una explicación breve, para decirse en voz alta, seguida de las preguntas que s
 
 ## La explicación de 90 segundos
 
-> En mi práctica de inteligencia de datos opero un proceso semanal que cruza unas 3,400 alertas de bienestar con 1,700 casos del CRM antes de que lleguen a un tablero. Lo difícil no es el tablero, sino asegurar que los números que lo alimentan sean confiables. Ese trabajo es confidencial, así que reconstruí el método desde cero, en público, sobre un funnel de reclutamiento.
+> En una práctica de inteligencia de datos operé un proceso semanal que conciliaba registros de distintos sistemas antes de que llegaran a un tablero. Lo difícil no era el tablero, sino asegurar que los números que lo alimentaban fueran confiables. Ese trabajo es confidencial, así que reconstruí el método desde cero, en público, sobre un funnel de reclutamiento.
 >
 > Tres sistemas describen a los mismos candidatos y no coinciden en nueve cosas: duplicados, variantes de escritura, llaves rotas y fechas imposibles. El pipeline identifica cada archivo por su contenido, lo valida en dos capas (pandera para el esquema y reglas escritas a mano para la lógica de negocio), corrige lo que se puede corregir de forma determinística y deja fuera de los KPIs lo que no es confiable. Después construye un modelo en DuckDB y calcula los KPIs en SQL.
 >
@@ -26,7 +26,7 @@ Una explicación breve, para decirse en voz alta, seguida de las preguntas que s
 Un pipeline que toma datos de reclutamiento de tres sistemas que no coinciden, demuestra que son confiables y solo entonces calcula los KPIs del funnel de contratación. La prueba es que cada control de calidad encuentra exactamente los errores que se sembraron a propósito, y nada en datos limpios.
 
 **2. ¿Por qué lo construiste?**
-En mi práctica hago lo mismo con datos confidenciales, así que no puedo mostrarlo. Quería evidencia pública y revisable del método. Elegí reclutamiento porque todo mundo entiende un funnel de contratación.
+En mi práctica apliqué el mismo método a datos confidenciales, así que no puedo mostrarlo. Quería evidencia pública y revisable del método. Elegí reclutamiento porque todo mundo entiende un funnel de contratación.
 
 **3. ¿Los datos son reales?**
 No, son sintéticos, generados con una semilla fija. Eso es una ventaja: como sé exactamente qué errores y qué efectos sembré, puedo comprobar que el pipeline los encuentra. Todas las secciones y diapositivas de hallazgos dicen que los datos son sintéticos.
